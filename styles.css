@@ -1,0 +1,467 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* fresh clean background – modern matte finish */
+:root {
+  --bg-page: #f1f5f9;
+  --card-bg: #ffffff;
+  --sidebar-bg: #ffffff;
+  --primary-navy: #0f2b3d;
+  --primary-dark: #1a4a6f;
+  --accent-coral: #e05a2a;
+  --text-main: #1e293b;
+  --text-muted: #475569;
+  --border-light: #e9eef3;
+  --shadow-elegant:
+    0 20px 35px -12px rgba(0, 0, 0, 0.08), 0 0 0 1px rgba(0, 0, 0, 0.02);
+  --radius-card: 1.5rem;
+}
+
+body {
+  background: var(--bg-page);
+  font-family:
+    "Inter",
+    "Segoe UI",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  color: var(--text-main);
+  line-height: 1.45;
+  padding: 2rem 1rem;
+}
+
+.page-shell {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.resume {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  background: var(--card-bg);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-elegant);
+  overflow: hidden;
+}
+
+/* ========= SIDEBAR ========= */
+.sidebar {
+  background: var(--sidebar-bg);
+  border-right: 1px solid var(--border-light);
+  padding: 1.8rem 1.5rem;
+}
+
+.avatar-card {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.avatar-card img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 28px;
+  border: 3px solid white;
+  box-shadow: 0 15px 25px -10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-block {
+  margin-bottom: 1.8rem;
+}
+
+.sidebar-block h2 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--accent-coral);
+  margin-bottom: 1rem;
+  border-left: 3px solid var(--accent-coral);
+  padding-left: 0.7rem;
+}
+
+.sidebar-block dl {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.sidebar-block dt {
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: var(--primary-navy);
+  margin-bottom: 0.2rem;
+}
+
+.sidebar-block dd {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-left: 0;
+  line-height: 1.4;
+}
+
+.sidebar-block p,
+.sidebar-block li {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.sidebar-block ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.sidebar-block li {
+  margin-bottom: 0.5rem;
+}
+
+.sidebar-block a {
+  color: var(--primary-dark);
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 1px dotted var(--accent-coral);
+}
+
+/* ========= MAIN CONTENT ========= */
+.main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  padding: 1.8rem 1.8rem 1.8rem 1.8rem;
+}
+
+.page-header {
+  margin-bottom: 0.2rem;
+  border-bottom: 2px solid rgba(224, 90, 42, 0.2);
+  padding-bottom: 0.8rem;
+}
+
+.job-title {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--accent-coral);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+h1 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, #0f2b3d 0%, #1a4a6f 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.section-card {
+  background: #ffffff;
+  border-radius: 1.25rem;
+  padding: 1.2rem 1.4rem;
+  border: 1px solid var(--border-light);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+}
+
+.section-card h2 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--primary-navy);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.section-card h2:after {
+  content: "";
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    var(--accent-coral),
+    rgba(224, 90, 42, 0.2)
+  );
+  border-radius: 3px;
+}
+
+.profile-card p {
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+  max-width: 100%;
+}
+
+.experience-item {
+  margin-bottom: 1.2rem;
+}
+
+.experience-item:last-child {
+  margin-bottom: 0;
+}
+
+.experience-item h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--primary-navy);
+  margin-bottom: 0.2rem;
+}
+
+.meta {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--accent-coral);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.6rem;
+}
+
+.experience-item ul {
+  padding-left: 1.2rem;
+  margin: 0;
+}
+
+.experience-item li {
+  font-size: 0.82rem;
+  margin-bottom: 0.45rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2rem;
+}
+
+.education-item {
+  margin-bottom: 0.8rem;
+}
+
+.education-item .meta {
+  font-size: 0.68rem;
+  text-transform: none;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.education-item p {
+  font-size: 0.85rem;
+  color: var(--text-main);
+  font-weight: 500;
+}
+
+.skills-card ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-left: 0;
+  list-style: none;
+  margin-top: 0.2rem;
+}
+
+.skills-card li {
+  background: #f1f5f9;
+  padding: 0.3rem 0.9rem;
+  border-radius: 40px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--primary-dark);
+  border: 1px solid #e2e8f0;
+}
+
+@media (max-width: 860px) {
+  .resume {
+    grid-template-columns: 1fr;
+  }
+  .sidebar {
+    border-right: none;
+    border-bottom: 1px solid var(--border-light);
+  }
+  .two-column {
+    grid-template-columns: 1fr;
+  }
+  body {
+    padding: 1rem;
+  }
+}
+
+/* ========= PRINT STYLES - NORMAL SIZE, FILLS FULL PAGE ========= */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 0.3in 0.3in;
+  }
+
+  html,
+  body {
+    background: white !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .page-shell {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .resume {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 0;
+    background: white;
+    box-shadow: none;
+    border-radius: 0;
+    border: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+  }
+
+  /* Sidebar - normal size */
+  .sidebar {
+    background: white;
+    border-right: 1px solid #ccc;
+    padding: 0.8rem 1rem !important;
+    margin: 0;
+  }
+
+  .avatar-card img {
+    width: 130px !important;
+    height: 130px !important;
+    border-radius: 20px;
+    box-shadow: none;
+    border: 1px solid #ddd;
+  }
+
+  .sidebar-block {
+    margin-bottom: 1rem;
+  }
+
+  .sidebar-block h2 {
+    font-size: 0.75rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .sidebar-block dt {
+    font-size: 0.7rem;
+  }
+
+  .sidebar-block dd {
+    font-size: 0.7rem;
+  }
+
+  .sidebar-block p {
+    font-size: 0.7rem;
+  }
+
+  .sidebar-block li {
+    font-size: 0.7rem;
+  }
+
+  /* Main content - normal size */
+  .main-content {
+    padding: 0.8rem 1rem 0.8rem 1rem !important;
+    gap: 0.8rem;
+  }
+
+  .page-header {
+    padding-bottom: 0.3rem;
+    margin-bottom: 0;
+  }
+
+  .job-title {
+    font-size: 0.7rem;
+  }
+
+  h1 {
+    font-size: 2rem !important;
+    background: none;
+    color: #0f2b3d !important;
+    -webkit-background-clip: unset;
+  }
+
+  .section-card {
+    padding: 0.7rem 0.9rem !important;
+    margin-bottom: 0.6rem !important;
+    border: 1px solid #eee;
+  }
+
+  .section-card h2 {
+    font-size: 0.8rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .profile-card p {
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+
+  .experience-item {
+    margin-bottom: 0.8rem;
+  }
+
+  .experience-item h3 {
+    font-size: 0.85rem;
+  }
+
+  .meta {
+    font-size: 0.62rem;
+  }
+
+  .experience-item li {
+    font-size: 0.72rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .two-column {
+    gap: 0.8rem;
+  }
+
+  .education-item {
+    margin-bottom: 0.5rem;
+  }
+
+  .education-item .meta {
+    font-size: 0.6rem;
+  }
+
+  .education-item p {
+    font-size: 0.72rem;
+  }
+
+  .skills-card ul {
+    gap: 0.35rem;
+  }
+
+  .skills-card li {
+    font-size: 0.68rem;
+    padding: 0.2rem 0.7rem;
+  }
+
+  /* Prevent page breaks inside blocks */
+  .resume,
+  .sidebar,
+  .main-content,
+  .section-card,
+  .experience-item,
+  .education-item {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+}
